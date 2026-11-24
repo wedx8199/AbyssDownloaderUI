@@ -8,7 +8,30 @@ Currently supported on **Linux only**. A Windows version is planned for a later 
 
 ## Prerequisites
 
-Before using the app, ensure that **Java Development Kit (JDK 21)** is installed. Python 3.10+ is also required. Use a normal desktop session (Tkinter needs a display).
+Before using the app, ensure **Python 3.10+** and **Java Development Kit (JDK 21)** are installed. Use a normal desktop session (Tkinter needs a display).
+
+### Install Python (Linux)
+
+Install Python 3, its virtual-environment support, and Tkinter using your distribution's package manager:
+
+**Ubuntu / Debian:**
+
+```bash
+sudo apt update
+sudo apt install python3 python3-venv python3-tk
+```
+
+**Fedora:**
+
+```bash
+sudo dnf install python3 python3-tkinter
+```
+
+Check that Python is version 3.10 or newer:
+
+```bash
+python3 --version
+```
 
 ### Installation instructions for JDK 21 (Linux)
 
